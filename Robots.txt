@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://raiarslan807.github.io/azmira-website/sitemap.xml
