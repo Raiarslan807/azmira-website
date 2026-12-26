@@ -2,7 +2,7 @@
 
 **Inspired by Nature. Crafted with Care.**
 
-A premium, responsive brand showcase website for AZMIRA, a Pakistani herbal hair-care brand.
+A responsive brand showcase website for AZMIRA, a Pakistani herbal hair-care brand.
 
 ## About AZMIRA
 
@@ -50,7 +50,7 @@ Alternatively, use the VS Code Live Server extension for local development.
 
 ## Contact & Social Media
 
-- **Website:** https://azmira.pk
+- **Website:** https://azmiraofficial.store
 - **WhatsApp:** +92 301 4729563
 - **Instagram:** [@azmira__official](https://www.instagram.com/azmira__official/)
 - **Facebook:** [@azmiraofficial1](https://www.facebook.com/azmiraofficial1)
@@ -66,3 +66,13 @@ To establish AZMIRA's digital presence through an elegant online showcase, intro
 *Inspired by Nature. Crafted with Care.*
 
 © 2026 AZMIRA. All Rights Reserved.
+## Deployment
+
+This repository is configured for static hosting on Cloudflare Pages.
+
+- Framework preset: None
+- Build command: leave blank
+- Build output directory: `.` (repository root)
+- Production branch: `main`
+
+The site uses plain HTML, CSS and JavaScript; no npm build step is required.
